@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab Inventory Tracker</title>
+  </head>
+  <body class=" bg-[#f0ede4]">
+    <header class="py-4 bg-[#004741] mb-4">
+      <h1 class="text-center font-bold text-2xl text-[#f0ede4]">Lab Inventory Tracker</h1>
+    </header>
+
+    <main class="mt-10">
+      <section class="max-w-[90vw] mx-auto" id="sectionBarang">
+        <form id="inventoryForm" class="flex flex-col">
+          <label for="inputNamaBarang" class="font-bold mb-2">Nama Barang</label>
+          <input type="text" id="inputNamaBarang" placeholder="Nama Barang" class="border p-2 rounded-lg border-green-600 mb-4"/>
+
+          <label for="inputJumlahBarang" class="font-bold mb-2">Jumlah Barang</label>
+          <input type="number" id="inputJumlahBarang" placeholder="Jumlah" class="border p-2 rounded-lg border-green-600 mb-4"/>
+
+          <label for="inputKategori" class="font-bold mb-2">Kategori Barang</label>
+          <select id="inputKategori" class="border p-2 rounded-lg border-green-600 mb-10">
+            <option value="">Pilih Kategori</option>
+            <option>Input Device</option>
+            <option>Output Device</option>
+            <option>Network Device</option>
+          </select>
+
+          <button type="submit" class="py-2 px-4 bg-green-400 rounded-lg hover:bg-green-600 transition-all duration-300 text-white font-bold">Tambah Barang</button>
+        </form>
+
+        <div id="inventoryContainer"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-10"
+        ></div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
